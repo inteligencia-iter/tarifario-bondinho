@@ -1,0 +1,455 @@
+{
+  "data_coleta": "2026-11-01T15:52:49.247250+00:00",
+  "sites": {
+    "Paineiras-Corcovado": [
+      {
+        "sku": 3073,
+        "nome": "Ingresso Cristo Redentor",
+        "categorias": {
+          "Adulto": 87,
+          "Idoso": 60,
+          "ID Jovem": 60,
+          "PCD": 60,
+          "Estudante": 60
+        },
+        "locais_embarque": [
+          "Paineiras Corcovado",
+          "Largo do Machado",
+          "Copacabana",
+          "Catedral Metropolitana"
+        ],
+        "precos_por_local_embarque": {
+          "Paineiras Corcovado": {
+            "Adulto": 89,
+            "Idoso": 61.5,
+            "ID Jovem": 61.5,
+            "PCD": 61.5,
+            "Estudante": 61.5
+          },
+          "Largo do Machado": {
+            "Adulto": 134,
+            "Idoso": 106.5,
+            "ID Jovem": 106.5,
+            "PCD": 106.5,
+            "Estudante": 106.5
+          },
+          "Copacabana": {
+            "Adulto": 134,
+            "Idoso": 106.5,
+            "ID Jovem": 106.5,
+            "PCD": 106.5,
+            "Estudante": 106.5
+          },
+          "Catedral Metropolitana": {
+            "Adulto": 134,
+            "Idoso": 106.5,
+            "ID Jovem": 106.5,
+            "PCD": 106.5,
+            "Estudante": 106.5
+          }
+        }
+      },
+      {
+        "sku": 4552,
+        "nome": "Combo Cristo Redentor + AquaRio",
+        "categorias": {
+          "Inteira": 201.4,
+          "Idoso": 135,
+          "ID Jovem": 135,
+          "PCD": 135,
+          "Estudante": 135
+        },
+        "locais_embarque": [
+          "Paineiras Corcovado"
+        ]
+      }
+    ],
+    "AquaRio": [
+      {
+        "sku": 10428,
+        "nome": "Campanha WhatsApp",
+        "categorias": {
+          "Inteira - Brasileira": 108,
+          "Meia Entrada": 72,
+          "Infantil": 63,
+          "Promocional Rio de Janeiro": 89,
+          "Inteira": 126
+        }
+      },
+      {
+        "sku": 7564,
+        "nome": "Combo AquaRio + Cristo Redentor",
+        "categorias": {
+          "Inteira": 203.4,
+          "Idoso": 133,
+          "ID Jovem": 133,
+          "PCD": 133,
+          "Estudante": 133
+        },
+        "locais_embarque": [
+          "Paineiras Corcovado"
+        ]
+      },
+      {
+        "sku": 7643,
+        "nome": "Ingresso AquaRio",
+        "categorias": {
+          "Promocional Dia das Mulheres": 80,
+          "Promocional - Inteira": 99,
+          "Promocional Dia das Mães": 80,
+          "Inteira": 160,
+          "Meia Entrada": 80,
+          "Infantil": 70,
+          "Criança isento": 0,
+          "Cortesia": 0,
+          "Promocional Rio de Janeiro": 99,
+          "Promocional Brasileiro": 99,
+          "Promocional Dia das Crianças": 49.9,
+          "Promocional Aniversário AquaRio": 0,
+          "Promocional Black November": 99,
+          "PCD": 0,
+          "Inteira - Brasileira": 150,
+          "Promocional Carioca Infantil": 45,
+          "Promoção O Amor Está no Mar": 80,
+          "Promocional  Dia do Professor": 0,
+          "Professor - Acompanhante": 80,
+          "Promocional Copa": 80
+        }
+      },
+      {
+        "sku": 7646,
+        "nome": "Ingresso Museu de Cera",
+        "categorias": {
+          "Inteira": 66,
+          "Meia Entrada": 33,
+          "Promocional Dia das Crianças": 0,
+          "Promocional  Dia do Professor": 0,
+          "Promocional Copa": 33
+        }
+      },
+      {
+        "sku": 7647,
+        "nome": "Ingresso Mar de Espelhos",
+        "categorias": {
+          "Inteira": 66,
+          "Meia Entrada": 33,
+          "Promocional Dia das Crianças": 0,
+          "Promocional  Dia do Professor": 0,
+          "Promocional Copa": 33
+        }
+      },
+      {
+        "sku": 7703,
+        "nome": "Promocional Aniversariantes de Novembro",
+        "categorias": {
+          "Promoção Black Friday": 99,
+          "Promocional Aniversariante": 0,
+          "Inteira": 160,
+          "Meia Entrada": 80,
+          "Infantil": 70,
+          "Promocional Rio de Janeiro": 99,
+          "Promocional Dia das Crianças": 0,
+          "Inteira - Brasileira": 150,
+          "Promocional  Dia do Professor": 0,
+          "Professor - Acompanhante": 80
+        }
+      },
+      {
+        "sku": 12558,
+        "nome": "Promocional Dia dos Professores",
+        "categorias": {
+          "Inteira": 160,
+          "Inteira - Brasileira": 150,
+          "Promoção Black Friday": 99,
+          "Meia Entrada": 80,
+          "Infantil": 70,
+          "Promocional Rio de Janeiro": 99,
+          "Promocional Dia das Crianças": 0,
+          "Promocional  Dia do Professor": 0,
+          "Professor - Acompanhante": 80
+        }
+      },
+      {
+        "sku": 9944,
+        "nome": "Experiência completa + GEX - E-Commerce - Promoção Dia dos Pais",
+        "categorias": {
+          "Inteira": 265,
+          "Meia Entrada": 174,
+          "Infantil": 169,
+          "Promocional Rio de Janeiro": 199,
+          "Promocional Dia dos Pais": 174
+        }
+      },
+      {
+        "sku": 7661,
+        "nome": "AquaRio - Sessão Azul",
+        "categorias": {
+          "Meia entrada acompanhante Sessão Azul": 81
+        }
+      },
+      {
+        "sku": 7663,
+        "nome": "Combo AquaRio + Mar de Espelhos",
+        "categorias": {
+          "Inteira": 175,
+          "Meia Entrada": 104.5,
+          "Infantil": 99.5,
+          "Criança isento": 0,
+          "Cortesia": 0,
+          "Promocional Rio de Janeiro": 0
+        }
+      },
+      {
+        "sku": 9288,
+        "nome": "Controle de Acesso - AquaRio",
+        "categorias": {
+          "Visita Institucional": 0,
+          "Visita Técnica": 0
+        }
+      },
+      {
+        "sku": 9740,
+        "nome": "GEX (Globo Experience)",
+        "categorias": {
+          "Inteira": 0,
+          "Meia Entrada": 0,
+          "Infantil": 0,
+          "Promocional Dia das Crianças": 0,
+          "Promocional  Dia do Professor": 0,
+          "Promocional Copa": 33,
+          "ANIVERSÁRIO GEX": 0
+        }
+      },
+      {
+        "sku": 9813,
+        "nome": "Combo AquaRio + GEX (Globo Experience)",
+        "categorias": {
+          "Inteira": 185,
+          "Meia Entrada": 108,
+          "Infantil": 103,
+          "Promocional Rio de Janeiro": 144,
+          "Promocional Copa": 108
+        }
+      },
+      {
+        "sku": 9814,
+        "nome": "Combo Aquário + Mar de Espelhos + GEX",
+        "categorias": {
+          "Inteira": 230,
+          "Meia Entrada": 141,
+          "Infantil": 136,
+          "Promocional Rio de Janeiro": 175
+        }
+      },
+      {
+        "sku": 9822,
+        "nome": "Combo Aquário + Museu de Cera + GEX",
+        "categorias": {
+          "Inteira": 230,
+          "Meia Entrada": 141,
+          "Infantil": 136,
+          "Promocional Rio de Janeiro": 175
+        }
+      },
+      {
+        "sku": 9824,
+        "nome": "Experiência Completa + GEX (Globo Experience)",
+        "categorias": {
+          "Inteira": 265,
+          "Meia Entrada": 174,
+          "Infantil": 169,
+          "Promocional Rio de Janeiro": 199,
+          "Promocional Dia dos Pais": 174,
+          "Promocional Copa": 174
+        }
+      },
+      {
+        "sku": 12630,
+        "nome": "Ingresso Mar de Espelhos - MDE",
+        "categorias": {
+          "Inteira": 66,
+          "Meia Entrada": 33
+        }
+      },
+      {
+        "sku": 7662,
+        "nome": "Combo AquaRio + Museu de Cera",
+        "categorias": {
+          "Inteira": 216,
+          "Meia Entrada": 113,
+          "Infantil": 103,
+          "Criança isento": 0,
+          "Cortesia": 0,
+          "Promocional Rio de Janeiro": 165
+        }
+      },
+      {
+        "sku": 12627,
+        "nome": "Experiência Completa + GEX (Globo Experience) - MDE",
+        "categorias": {
+          "Inteira": 265,
+          "Meia Entrada": 174,
+          "Infantil": 169,
+          "Promocional Rio de Janeiro": 199,
+          "Promocional Dia dos Pais": 174,
+          "Promocional Copa": 174
+        }
+      },
+      {
+        "sku": 12628,
+        "nome": "Combo AquaRio + Mar de Espelhos - MDE",
+        "categorias": {
+          "Inteira": 175,
+          "Meia Entrada": 104.5,
+          "Infantil": 99.5,
+          "Criança isento": 0,
+          "Cortesia": 0,
+          "Promocional Rio de Janeiro": 0
+        }
+      },
+      {
+        "sku": 7648,
+        "nome": "Passaporte Anual",
+        "categorias": {
+          "Adulto": 190,
+          "Especial": 0
+        }
+      }
+    ],
+    "BioParque do Rio": [
+      {
+        "sku": 8413,
+        "nome": "Ingresso BioParque do Rio",
+        "categorias": {
+          "Promocional Aniversariante": 0,
+          "Adulto": 39.9,
+          "Infantil": 25.8,
+          "Idoso": 25.8,
+          "Estudante/ID Jovem": 0,
+          "Pessoa com deficiência": 25.8,
+          "PROMOÇÃO INFANTIL": 10,
+          "Meia Entrada": 25.8,
+          "Acompanhante PCD": 0,
+          "Cortesia": 0,
+          "Inteira  RCV": 0,
+          "Meia-entrada - RCV": 0,
+          "Promocional Dia das Mães": 0,
+          "Promocional Rock In Rio": 39.9,
+          "Evento Avistar": 39.9,
+          "Promocional Dia das Crianças": 10,
+          "Promocional Diversão em dobro": 0,
+          "Promocional Infantil": 0,
+          "Promoção Independência": 32.5,
+          "Promoção Acompanhante Independência": 32.5,
+          "Promocional  Dia do Professor": 32.5,
+          "Professor - Acompanhante": 32.5,
+          "Promocional Copa": 32.5,
+          "Acompanhante Copa": 32.5
+        },
+        "precos_por_temporada": {
+          "D0 (hoje, 2026-11-01)": {
+            "Adulto": 69,
+            "Infantil": 34.5,
+            "Idoso": 34.5,
+            "Pessoa com deficiência": 34.5,
+            "Meia Entrada": 34.5
+          },
+          "Alta - Antecipada (ex: 2026-11-02)": {
+            "Adulto": 62,
+            "Infantil": 34.5,
+            "Idoso": 34.5,
+            "Pessoa com deficiência": 34.5,
+            "Meia Entrada": 34.5
+          },
+          "Baixa - Antecipada (ex: 2026-11-04)": {
+            "Adulto": 55,
+            "Infantil": 30.5,
+            "Idoso": 30.5,
+            "Pessoa com deficiência": 30.5,
+            "Meia Entrada": 30.5
+          }
+        }
+      },
+      {
+        "sku": 9125,
+        "nome": "Ingresso BioParque - Aniversariante",
+        "categorias": {
+          "Adulto": 39.9,
+          "Promocional Aniversariante": 0
+        }
+      },
+      {
+        "sku": 10230,
+        "nome": "Promocional Dia dos Professores",
+        "categorias": {
+          "Adulto": 65,
+          "Infantil": 32.5,
+          "Idoso": 32.5,
+          "Pessoa com deficiência": 32.5,
+          "Meia Entrada": 32.5,
+          "Promocional  Dia do Professor": 29,
+          "Professor - Acompanhante": 29
+        }
+      },
+      {
+        "sku": 11362,
+        "nome": "Passaporte BioParque - Promoção",
+        "categorias": {
+          "Adulto": 99.9,
+          "Especial": 49.9,
+          "Sócio Embaixador": 0,
+          "Sócio Isento": 0
+        }
+      },
+      {
+        "sku": 11967,
+        "nome": "Ingresso BioParque do Rio - Caravana do Silvinho",
+        "categorias": {
+          "Caravana do Silvinho": 0
+        }
+      },
+      {
+        "sku": 8415,
+        "nome": "Passaporte Anual",
+        "categorias": {
+          "Adulto": 99.9,
+          "Especial": 49.9,
+          "Sócio Meia Entrada": 50,
+          "Sócio Embaixador": 0,
+          "Sócio Isento": 0
+        }
+      },
+      {
+        "sku": 9557,
+        "nome": "Passaporte Anual - Sescoop",
+        "categorias": {
+          "Adulto": 99.9,
+          "Especial": 49.9,
+          "Sócio Meia Entrada": 50,
+          "Sócio Embaixador": 0,
+          "Sócio Isento": 0
+        }
+      },
+      {
+        "sku": 10011,
+        "nome": "BioParque - Sessão Azul",
+        "categorias": {
+          "ISENTO": 0,
+          "Acompanhante": 32.5
+        }
+      },
+      {
+        "sku": 12511,
+        "nome": "Crianças pagam R$20",
+        "categorias": {
+          "Adulto": 69,
+          "Dia das crianças": 20
+        }
+      }
+    ]
+  },
+  "erros": {
+    "Parque Bondinho Pão de Açúcar (próprio)": "403 Client Error: Forbidden for url: https://backend.bondinho.com.br/api/Products/GetProductsRangeFromCategories",
+    "Trem do Corcovado": "404 Client Error: Not Found for url: https://www.tremdocorcovado.rio/Home/getTicket"
+  }
+}
